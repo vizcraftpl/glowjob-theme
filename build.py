@@ -2,7 +2,7 @@
 python build.py --check   only checks that the generated files match tokens.json (exit code 1 if not).
 
 Templates use @name@ for a colour (#RRGGBB), @name/0.4@ for it with alpha in the target's own notation, and
-@r:card@ for a radius in px. tk/ is maintained by hand (it is the GlowJob PC app's ttk theme); preview/ uses css/.
+@r:card@ for a radius in px. tk/ has its own generator, tk/make_tk_theme.py; preview/ uses css/.
 """
 import json
 import re

@@ -196,7 +196,7 @@ plt.style.use("path/to/matplotlib/glowjob.mplstyle")
 2. Run `python build.py`. It uses only the standard library.
 3. Run `python build.py --check` to confirm the generated files match the tokens. CI can use it too.
 
-The Tk theme in `tk/` is the exception. It's maintained by hand: its colours are also baked into the sprite sheet.
+The Tk theme in `tk/` is the exception: its colours are baked into a sprite sheet, recoloured from Sun Valley by `tk/make_tk_theme.py` (needs `sv-ttk`, `numpy` and `pillow`). It is also the GlowJob PC app's theme, used from this repository.
 
 ## How it was checked
 
