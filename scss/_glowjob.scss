@@ -1,0 +1,71 @@
+// GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+// Use: @use "glowjob" as gj;  then gj.$gj-pink, @include gj.neon-border(gj.$gj-card-sel), ...
+$gj-bg: #120424 !default;
+$gj-deep: #0B0218 !default;
+$gj-panel: #1E0A36 !default;
+$gj-panel-hi: #2A1248 !default;
+$gj-panel-top: #341758 !default;
+$gj-card-sel: #3A0F4E !default;
+$gj-line: #3A1F5C !default;
+$gj-border: #5A2F86 !default;
+$gj-pink: #FF2EA6 !default;
+$gj-pink-soft: #FF5EC4 !default;
+$gj-gold: #FFD15C !default;
+$gj-purple: #8F2BFF !default;
+$gj-violet: #B94DFF !default;
+$gj-text: #F6EEFF !default;
+$gj-muted: #B9A3D6 !default;
+$gj-dim: #5E4A78 !default;
+$gj-ok: #6CFFC0 !default;
+$gj-warn: #FFD15C !default;
+$gj-err: #FF5470 !default;
+$gj-on-accent: #FFFFFF !default;
+$gj-radius-control: 8px !default;
+$gj-radius-tile: 10px !default;
+$gj-radius-card: 12px !default;
+$gj-radius-large: 14px !default;
+$gj-radius-pill: 999px !default;
+$gj-neon: linear-gradient(90deg, #8F2BFF 0%, #FF2EA6 50%, #FFD15C 100%) !default;
+$gj-data-colors: (#FF2EA6, #FFD15C, #6CFFC0, #B94DFF, #4DC9FF, #FF8A3D, #FF9EDB, #8F2BFF) !default;
+$gj-font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif !default;
+$gj-font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif !default;
+$gj-font-mono: "Cascadia Mono", "Cascadia Code", Consolas, SFMono-Regular, Menlo, monospace !default;
+
+$gj-colors: (
+  "bg": $gj-bg,
+  "deep": $gj-deep,
+  "panel": $gj-panel,
+  "panel-hi": $gj-panel-hi,
+  "panel-top": $gj-panel-top,
+  "card-sel": $gj-card-sel,
+  "line": $gj-line,
+  "border": $gj-border,
+  "pink": $gj-pink,
+  "pink-soft": $gj-pink-soft,
+  "gold": $gj-gold,
+  "purple": $gj-purple,
+  "violet": $gj-violet,
+  "text": $gj-text,
+  "muted": $gj-muted,
+  "dim": $gj-dim,
+  "ok": $gj-ok,
+  "warn": $gj-warn,
+  "err": $gj-err,
+  "on-accent": $gj-on-accent
+) !default;
+
+// neon outline on any rounded box (the selected-tile look)
+@mixin neon-border($fill: $gj-card-sel, $width: 1.5px) {
+  border: $width solid transparent;
+  background: linear-gradient($fill, $fill) padding-box, $gj-neon border-box;
+}
+
+@mixin card {
+  background: $gj-panel;
+  border: 1px solid $gj-line;
+  border-radius: $gj-radius-card;
+}
+
+@mixin glow($color: $gj-pink) {
+  box-shadow: 0 0 18px rgba($color, .45);
+}

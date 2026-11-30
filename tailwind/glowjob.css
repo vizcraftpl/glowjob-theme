@@ -1,0 +1,46 @@
+/* GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+   Tailwind CSS v4:  @import "tailwindcss";  @import "./glowjob.css";
+   Classes: bg-gj-bg, text-gj-pink, border-gj-line, rounded-gj-card, bg-gj-neon, shadow-gj-glow, font-gj ... */
+@theme {
+  --color-gj-bg: #120424;
+  --color-gj-deep: #0B0218;
+  --color-gj-panel: #1E0A36;
+  --color-gj-panel-hi: #2A1248;
+  --color-gj-panel-top: #341758;
+  --color-gj-card-sel: #3A0F4E;
+  --color-gj-line: #3A1F5C;
+  --color-gj-border: #5A2F86;
+  --color-gj-pink: #FF2EA6;
+  --color-gj-pink-soft: #FF5EC4;
+  --color-gj-gold: #FFD15C;
+  --color-gj-purple: #8F2BFF;
+  --color-gj-violet: #B94DFF;
+  --color-gj-text: #F6EEFF;
+  --color-gj-muted: #B9A3D6;
+  --color-gj-dim: #5E4A78;
+  --color-gj-ok: #6CFFC0;
+  --color-gj-warn: #FFD15C;
+  --color-gj-err: #FF5470;
+  --color-gj-on-accent: #FFFFFF;
+  --color-gj-data-1: #FF2EA6;
+  --color-gj-data-2: #FFD15C;
+  --color-gj-data-3: #6CFFC0;
+  --color-gj-data-4: #B94DFF;
+  --color-gj-data-5: #4DC9FF;
+  --color-gj-data-6: #FF8A3D;
+  --color-gj-data-7: #FF9EDB;
+  --color-gj-data-8: #8F2BFF;
+  --radius-gj-control: 8px;
+  --radius-gj-tile: 10px;
+  --radius-gj-card: 12px;
+  --radius-gj-large: 14px;
+  --radius-gj-pill: 999px;
+  --shadow-gj-glow: 0 0 18px rgb(255 46 166 / 0.45);
+  --font-gj: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-gj-display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+  --font-gj-mono: "Cascadia Mono", "Cascadia Code", Consolas, SFMono-Regular, Menlo, monospace;
+}
+
+@utility bg-gj-neon {
+  background-image: linear-gradient(90deg, #8F2BFF 0%, #FF2EA6 50%, #FFD15C 100%);
+}

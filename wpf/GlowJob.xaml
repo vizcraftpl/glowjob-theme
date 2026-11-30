@@ -1,0 +1,264 @@
+<!-- GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+     WPF: add to App.xaml  <ResourceDictionary Source="GlowJob.xaml"/>  (inside Application.Resources /
+     ResourceDictionary.MergedDictionaries). Implicit styles cover Window, Button, TextBox, ComboBox, CheckBox,
+     ProgressBar, ToolTip; keyed: GjPrimaryButton, GjCard (Border), GjTile (ToggleButton), GjMuted (TextBlock). -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Color x:Key="GjBgColor">#120424</Color>
+    <Color x:Key="GjDeepColor">#0B0218</Color>
+    <Color x:Key="GjPanelColor">#1E0A36</Color>
+    <Color x:Key="GjPanelHiColor">#2A1248</Color>
+    <Color x:Key="GjPanelTopColor">#341758</Color>
+    <Color x:Key="GjCardSelColor">#3A0F4E</Color>
+    <Color x:Key="GjLineColor">#3A1F5C</Color>
+    <Color x:Key="GjBorderColor">#5A2F86</Color>
+    <Color x:Key="GjPinkColor">#FF2EA6</Color>
+    <Color x:Key="GjPinkSoftColor">#FF5EC4</Color>
+    <Color x:Key="GjGoldColor">#FFD15C</Color>
+    <Color x:Key="GjPurpleColor">#8F2BFF</Color>
+    <Color x:Key="GjVioletColor">#B94DFF</Color>
+    <Color x:Key="GjTextColor">#F6EEFF</Color>
+    <Color x:Key="GjMutedColor">#B9A3D6</Color>
+    <Color x:Key="GjDimColor">#5E4A78</Color>
+    <Color x:Key="GjOkColor">#6CFFC0</Color>
+    <Color x:Key="GjWarnColor">#FFD15C</Color>
+    <Color x:Key="GjErrColor">#FF5470</Color>
+    <Color x:Key="GjOnAccentColor">#FFFFFF</Color>
+    <SolidColorBrush x:Key="GjBgBrush" Color="{StaticResource GjBgColor}"/>
+    <SolidColorBrush x:Key="GjDeepBrush" Color="{StaticResource GjDeepColor}"/>
+    <SolidColorBrush x:Key="GjPanelBrush" Color="{StaticResource GjPanelColor}"/>
+    <SolidColorBrush x:Key="GjPanelHiBrush" Color="{StaticResource GjPanelHiColor}"/>
+    <SolidColorBrush x:Key="GjPanelTopBrush" Color="{StaticResource GjPanelTopColor}"/>
+    <SolidColorBrush x:Key="GjCardSelBrush" Color="{StaticResource GjCardSelColor}"/>
+    <SolidColorBrush x:Key="GjLineBrush" Color="{StaticResource GjLineColor}"/>
+    <SolidColorBrush x:Key="GjBorderBrush" Color="{StaticResource GjBorderColor}"/>
+    <SolidColorBrush x:Key="GjPinkBrush" Color="{StaticResource GjPinkColor}"/>
+    <SolidColorBrush x:Key="GjPinkSoftBrush" Color="{StaticResource GjPinkSoftColor}"/>
+    <SolidColorBrush x:Key="GjGoldBrush" Color="{StaticResource GjGoldColor}"/>
+    <SolidColorBrush x:Key="GjPurpleBrush" Color="{StaticResource GjPurpleColor}"/>
+    <SolidColorBrush x:Key="GjVioletBrush" Color="{StaticResource GjVioletColor}"/>
+    <SolidColorBrush x:Key="GjTextBrush" Color="{StaticResource GjTextColor}"/>
+    <SolidColorBrush x:Key="GjMutedBrush" Color="{StaticResource GjMutedColor}"/>
+    <SolidColorBrush x:Key="GjDimBrush" Color="{StaticResource GjDimColor}"/>
+    <SolidColorBrush x:Key="GjOkBrush" Color="{StaticResource GjOkColor}"/>
+    <SolidColorBrush x:Key="GjWarnBrush" Color="{StaticResource GjWarnColor}"/>
+    <SolidColorBrush x:Key="GjErrBrush" Color="{StaticResource GjErrColor}"/>
+    <SolidColorBrush x:Key="GjOnAccentBrush" Color="{StaticResource GjOnAccentColor}"/>
+    <LinearGradientBrush x:Key="GjNeonBrush" StartPoint="0,0.5" EndPoint="1,0.5">
+        <GradientStop Color="#8F2BFF" Offset="0"/>
+        <GradientStop Color="#FF2EA6" Offset="0.5"/>
+        <GradientStop Color="#FFD15C" Offset="1"/>
+    </LinearGradientBrush>
+    <CornerRadius x:Key="GjControlRadius">8</CornerRadius>
+    <CornerRadius x:Key="GjTileRadius">10</CornerRadius>
+    <CornerRadius x:Key="GjCardRadius">12</CornerRadius>
+    <FontFamily x:Key="GjFont">Segoe UI Variable Text, Segoe UI</FontFamily>
+
+    <Style TargetType="Window">
+        <Setter Property="Background" Value="{StaticResource GjBgBrush}"/>
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="FontFamily" Value="{StaticResource GjFont}"/>
+        <Setter Property="FontSize" Value="14"/>
+    </Style>
+    <Style TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+    </Style>
+    <Style x:Key="GjMuted" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="{StaticResource GjMutedBrush}"/>
+    </Style>
+    <Style x:Key="GjCard" TargetType="Border">
+        <Setter Property="Background" Value="{StaticResource GjPanelBrush}"/>
+        <Setter Property="BorderBrush" Value="{StaticResource GjLineBrush}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="CornerRadius" Value="{StaticResource GjCardRadius}"/>
+        <Setter Property="Padding" Value="16"/>
+    </Style>
+
+    <Style TargetType="Button">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="Background" Value="{StaticResource GjPanelHiBrush}"/>
+        <Setter Property="BorderBrush" Value="{StaticResource GjLineBrush}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Padding" Value="16,7"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border x:Name="bd" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{StaticResource GjControlRadius}"
+                            Padding="{TemplateBinding Padding}" SnapsToDevicePixels="True">
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="bd" Property="Background" Value="{StaticResource GjPanelTopBrush}"/>
+                            <Setter TargetName="bd" Property="BorderBrush" Value="{StaticResource GjBorderBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsPressed" Value="True">
+                            <Setter TargetName="bd" Property="Background" Value="{StaticResource GjCardSelBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="bd" Property="BorderBrush" Value="{StaticResource GjPinkSoftBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter TargetName="bd" Property="Background" Value="{StaticResource GjPanelBrush}"/>
+                            <Setter Property="Foreground" Value="{StaticResource GjDimBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style x:Key="GjPrimaryButton" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}">
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="FontWeight" Value="Bold"/>
+        <Setter Property="Padding" Value="22,9"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="Button">
+                    <Border x:Name="bd" Background="{StaticResource GjNeonBrush}" CornerRadius="18"
+                            Padding="{TemplateBinding Padding}" SnapsToDevicePixels="True">
+                        <Border.Effect>
+                            <DropShadowEffect Color="#FF2EA6" BlurRadius="18" ShadowDepth="0" Opacity="0.55"/>
+                        </Border.Effect>
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="bd" Property="Opacity" Value="0.92"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter TargetName="bd" Property="Opacity" Value="0.35"/>
+                            <Setter TargetName="bd" Property="Effect" Value="{x:Null}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <!-- selectable card: deeper fill and neon outline when checked -->
+    <Style x:Key="GjTile" TargetType="ToggleButton">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="Background" Value="{StaticResource GjPanelHiBrush}"/>
+        <Setter Property="Padding" Value="12,8"/>
+        <Setter Property="Cursor" Value="Hand"/>
+        <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ToggleButton">
+                    <Border x:Name="bd" Background="{TemplateBinding Background}" BorderThickness="1.5"
+                            BorderBrush="Transparent" CornerRadius="{StaticResource GjTileRadius}" Padding="{TemplateBinding Padding}">
+                        <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}" VerticalAlignment="Center"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="bd" Property="Background" Value="{StaticResource GjPanelTopBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="bd" Property="Background" Value="{StaticResource GjCardSelBrush}"/>
+                            <Setter TargetName="bd" Property="BorderBrush" Value="{StaticResource GjNeonBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter Property="Foreground" Value="{StaticResource GjDimBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style TargetType="TextBox">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="Background" Value="{StaticResource GjDeepBrush}"/>
+        <Setter Property="BorderBrush" Value="{StaticResource GjBorderBrush}"/>
+        <Setter Property="CaretBrush" Value="{StaticResource GjPinkBrush}"/>
+        <Setter Property="SelectionBrush" Value="{StaticResource GjPurpleBrush}"/>
+        <Setter Property="BorderThickness" Value="1"/>
+        <Setter Property="Padding" Value="8,6"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="TextBox">
+                    <Border x:Name="bd" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="{StaticResource GjControlRadius}">
+                        <ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}"/>
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="bd" Property="BorderBrush" Value="{StaticResource GjVioletBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="bd" Property="BorderBrush" Value="{StaticResource GjPinkBrush}"/>
+                        </Trigger>
+                        <Trigger Property="IsEnabled" Value="False">
+                            <Setter Property="Foreground" Value="{StaticResource GjDimBrush}"/>
+                            <Setter TargetName="bd" Property="BorderBrush" Value="{StaticResource GjLineBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style TargetType="CheckBox">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="CheckBox">
+                    <StackPanel Orientation="Horizontal" Background="Transparent">
+                        <Border x:Name="box" Width="18" Height="18" CornerRadius="5" BorderThickness="1"
+                                BorderBrush="{StaticResource GjBorderBrush}" Background="{StaticResource GjDeepBrush}">
+                            <Path x:Name="tick" Data="M3,9 L7,13 L15,4" Stroke="White" StrokeThickness="2" Visibility="Collapsed"/>
+                        </Border>
+                        <ContentPresenter Margin="8,0,0,0" VerticalAlignment="Center"/>
+                    </StackPanel>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="box" Property="Background" Value="{StaticResource GjPinkBrush}"/>
+                            <Setter TargetName="box" Property="BorderBrush" Value="{StaticResource GjPinkBrush}"/>
+                            <Setter TargetName="tick" Property="Visibility" Value="Visible"/>
+                        </Trigger>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="box" Property="BorderBrush" Value="{StaticResource GjVioletBrush}"/>
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style TargetType="ProgressBar">
+        <Setter Property="Height" Value="6"/>
+        <Setter Property="Foreground" Value="{StaticResource GjNeonBrush}"/>
+        <Setter Property="Background" Value="{StaticResource GjDeepBrush}"/>
+        <Setter Property="BorderThickness" Value="0"/>
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ProgressBar">
+                    <Grid>
+                        <Border x:Name="PART_Track" Background="{TemplateBinding Background}" CornerRadius="3"/>
+                        <Border x:Name="PART_Indicator" Background="{TemplateBinding Foreground}" CornerRadius="3"
+                                HorizontalAlignment="Left"/>
+                    </Grid>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style TargetType="ToolTip">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="Background" Value="{StaticResource GjPanelHiBrush}"/>
+        <Setter Property="BorderBrush" Value="{StaticResource GjLineBrush}"/>
+        <Setter Property="Padding" Value="8,4"/>
+    </Style>
+
+    <Style TargetType="ComboBox">
+        <Setter Property="Foreground" Value="{StaticResource GjTextBrush}"/>
+        <Setter Property="Background" Value="{StaticResource GjDeepBrush}"/>
+        <Setter Property="BorderBrush" Value="{StaticResource GjBorderBrush}"/>
+    </Style>
+
+</ResourceDictionary>

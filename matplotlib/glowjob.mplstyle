@@ -1,0 +1,30 @@
+# GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+# matplotlib:  plt.style.use("path/to/glowjob.mplstyle")
+figure.facecolor: 120424
+figure.edgecolor: 120424
+savefig.facecolor: 120424
+savefig.edgecolor: 120424
+axes.facecolor: 1E0A36
+axes.edgecolor: 3A1F5C
+axes.labelcolor: B9A3D6
+axes.titlecolor: F6EEFF
+axes.titleweight: semibold
+axes.grid: True
+axes.axisbelow: True
+axes.spines.top: False
+axes.spines.right: False
+axes.prop_cycle: cycler('color', ['FF2EA6', 'FFD15C', '6CFFC0', 'B94DFF', '4DC9FF', 'FF8A3D', 'FF9EDB', '8F2BFF'])
+grid.color: 3A1F5C
+grid.linewidth: 0.8
+xtick.color: B9A3D6
+ytick.color: B9A3D6
+text.color: F6EEFF
+legend.facecolor: 2A1248
+legend.edgecolor: 3A1F5C
+legend.labelcolor: F6EEFF
+legend.framealpha: 1
+patch.edgecolor: 1E0A36
+lines.linewidth: 2.2
+image.cmap: magma
+font.family: sans-serif
+font.sans-serif: Segoe UI Variable Text, Segoe UI, DejaVu Sans, Arial, sans-serif

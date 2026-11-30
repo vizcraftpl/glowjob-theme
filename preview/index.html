@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlowJob Theme</title>
+<link rel="stylesheet" href="../css/glowjob.css">
+<style>
+  body { margin: 0; min-height: 100vh; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 48px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .stack { display: grid; gap: 10px; }
+  .tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; }
+  .sw { border-radius: var(--gj-radius-control); border: 1px solid var(--gj-line); overflow: hidden; font-size: 12px; }
+  .sw i { display: block; height: 44px; }
+  .sw span { display: block; padding: 6px 8px; background: var(--gj-panel); }
+  .sw b { display: block; font-weight: 600; }
+  .neonbar { height: 10px; border-radius: 5px; background: var(--gj-neon); }
+  .bars { display: flex; align-items: flex-end; gap: 10px; height: 120px; padding: 10px 4px 0; }
+  .bars div { flex: 1; border-radius: 6px 6px 0 0; }
+  header { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .gj-wordmark { font-size: 40px; }
+  label { font-size: 13px; color: var(--gj-muted); }
+</style>
+</head>
+<body class="gj">
+<main>
+  <header>
+    <div class="gj-wordmark"><span class="a">Glow</span><span class="b">Job</span> <span class="gj-muted" style="font-size:20px;font-weight:500">theme</span></div>
+    <div class="row"><span class="gj-chip">CSS</span><span class="gj-chip">Tailwind</span><span class="gj-chip">Power BI</span><span class="gj-chip">Tk · Qt · WPF · Compose · Flutter</span></div>
+  </header>
+
+  <div class="grid">
+    <section class="gj-card stack">
+      <h3 class="gj-card-title">Mode</h3>
+      <div class="tiles">
+        <button class="gj-tile"><span class="gj-tile-title">Relight</span><span class="gj-tile-sub">New light, same photo</span></button>
+        <button class="gj-tile" aria-pressed="true"><span class="gj-tile-title">New background</span><span class="gj-tile-sub">AI scene, subject as shot</span></button>
+        <button class="gj-tile"><span class="gj-tile-title">Cut-out</span><span class="gj-tile-sub">Transparent PNG</span></button>
+        <button class="gj-tile" disabled><span class="gj-tile-title">Upscale</span><span class="gj-tile-sub">2-4× bigger, sharper</span></button>
+      </div>
+      <button class="gj-btn gj-btn-primary">▶ Process selected</button>
+    </section>
+
+    <section class="gj-card stack">
+      <h3 class="gj-card-title">Controls</h3>
+      <label>Describe a place <input class="gj-input" style="width:100%;box-sizing:border-box" placeholder="Or describe a place…"></label>
+      <div class="row">
+        <select class="gj-input"><option>768</option><option>512</option></select>
+        <label class="row" style="gap:6px"><input type="checkbox" checked> Upscale 2×</label>
+        <label class="row" style="gap:6px"><input type="radio" name="r" checked> GPU</label>
+      </div>
+      <input type="range" value="70" style="width:100%">
+      <progress value="62" max="100"></progress>
+      <div class="row">
+        <button class="gj-btn">Open…</button>
+        <button class="gj-btn" disabled>Cancel</button>
+        <button class="gj-btn gj-btn-ghost">Licences</button>
+      </div>
+      <div class="row" style="font-size:13px"><span class="gj-ok">● ready · NPU</span><span class="gj-warn">⏳ loading…</span><span class="gj-err">✕ failed</span><a href="#">a link</a></div>
+    </section>
+
+    <section class="gj-card stack">
+      <h3 class="gj-card-title">Chart colours</h3>
+      <div class="bars" id="bars"></div>
+      <div class="neonbar"></div>
+      <table class="gj-table">
+        <tr><th>Image</th><th>Mode</th><th>Time</th></tr>
+        <tr><td>IMG_0001.jpg</td><td>Relight</td><td>12 s</td></tr>
+        <tr><td>IMG_0002.jpg</td><td>Cut-out</td><td>3 s</td></tr>
+      </table>
+    </section>
+  </div>
+
+  <h2 style="margin-top:32px">Palette</h2>
+  <div class="swatches" id="swatches"></div>
+</main>
+<script>
+  const names = ["bg","deep","panel","panel-hi","panel-top","card-sel","line","border","pink","pink-soft","gold",
+                 "purple","violet","text","muted","dim","ok","err"];
+  const css = getComputedStyle(document.documentElement);
+  const sw = document.getElementById("swatches");
+  for (const n of names) {
+    const v = css.getPropertyValue("--gj-" + n).trim();
+    sw.insertAdjacentHTML("beforeend", `<div class="sw"><i style="background:${v}"></i><span><b>${n}</b>${v}</span></div>`);
+  }
+  const bars = document.getElementById("bars");
+  [62, 88, 45, 74, 96, 38, 70, 55].forEach((h, i) =>
+    bars.insertAdjacentHTML("beforeend", `<div style="height:${h}%;background:var(--gj-data-${i + 1})"></div>`));
+</script>
+</body>
+</html>
