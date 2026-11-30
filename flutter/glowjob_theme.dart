@@ -11,6 +11,7 @@ class GlowColors {
   static const panelHi = Color(0xFF2A1248);
   static const panelTop = Color(0xFF341758);
   static const cardSel = Color(0xFF3A0F4E);
+  static const cardSelHi = Color(0xFF4A1458);
   static const line = Color(0xFF3A1F5C);
   static const border = Color(0xFF5A2F86);
   static const pink = Color(0xFFFF2EA6);
@@ -45,6 +46,7 @@ ThemeData glowJobTheme() {
     primary: GlowColors.pink, onPrimary: GlowColors.onAccent,
     primaryContainer: GlowColors.cardSel, onPrimaryContainer: GlowColors.text,
     secondary: GlowColors.gold, onSecondary: Colors.black,
+    secondaryContainer: GlowColors.cardSelHi, onSecondaryContainer: Colors.white,
     tertiary: GlowColors.violet, onTertiary: Colors.white,
     error: GlowColors.err, onError: Colors.black,
     surface: GlowColors.panel, onSurface: GlowColors.text, onSurfaceVariant: GlowColors.muted,

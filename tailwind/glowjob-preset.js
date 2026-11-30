@@ -12,6 +12,7 @@ module.exports = {
           'panel-hi': '#2A1248',
           'panel-top': '#341758',
           'card-sel': '#3A0F4E',
+          'card-sel-hi': '#4A1458',
           'line': '#3A1F5C',
           'border': '#5A2F86',
           'pink': '#FF2EA6',

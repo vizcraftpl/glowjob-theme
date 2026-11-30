@@ -10,6 +10,7 @@
     <Color x:Key="GjPanelHiColor">#2A1248</Color>
     <Color x:Key="GjPanelTopColor">#341758</Color>
     <Color x:Key="GjCardSelColor">#3A0F4E</Color>
+    <Color x:Key="GjCardSelHiColor">#4A1458</Color>
     <Color x:Key="GjLineColor">#3A1F5C</Color>
     <Color x:Key="GjBorderColor">#5A2F86</Color>
     <Color x:Key="GjPinkColor">#FF2EA6</Color>
@@ -30,6 +31,7 @@
     <SolidColorBrush x:Key="GjPanelHiBrush" Color="{StaticResource GjPanelHiColor}"/>
     <SolidColorBrush x:Key="GjPanelTopBrush" Color="{StaticResource GjPanelTopColor}"/>
     <SolidColorBrush x:Key="GjCardSelBrush" Color="{StaticResource GjCardSelColor}"/>
+    <SolidColorBrush x:Key="GjCardSelHiBrush" Color="{StaticResource GjCardSelHiColor}"/>
     <SolidColorBrush x:Key="GjLineBrush" Color="{StaticResource GjLineColor}"/>
     <SolidColorBrush x:Key="GjBorderBrush" Color="{StaticResource GjBorderColor}"/>
     <SolidColorBrush x:Key="GjPinkBrush" Color="{StaticResource GjPinkColor}"/>

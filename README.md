@@ -34,6 +34,7 @@ everywhere.
 | `panelHi` | `#2A1248` | Buttons, tiles, menus, hover |
 | `panelTop` | `#341758` | Pressed buttons, popovers |
 | `cardSel` | `#3A0F4E` | Selected card |
+| `cardSelHi` | `#4A1458` | Selected indicators (navigation, chips) |
 | `line` | `#3A1F5C` | Dividers, card borders |
 | `border` | `#5A2F86` | Input outlines |
 | `pink` | `#FF2EA6` | Primary accent |
@@ -157,7 +158,7 @@ Add it to `App.xaml`:
 Copy `compose/GlowTheme.kt` into your app and change its `package` line. It gives you:
 - **`GlowTheme { }`:** a Material 3 colour scheme and shapes.
 - **`Glow.*`:** the colours, the `Glow.Neon` brush and the corner sizes.
-- **Components:** `NeonButton` and `GlowTile`.
+- **Components:** `NeonButton`, `GlowTile` and `Wordmark`.
 
 ### Flutter
 

@@ -20,8 +20,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -33,6 +37,7 @@ object Glow {
     val PanelHi = Color(0xFF2A1248)
     val PanelTop = Color(0xFF341758)
     val CardSel = Color(0xFF3A0F4E)
+    val CardSelHi = Color(0xFF4A1458)
     val Line = Color(0xFF3A1F5C)
     val Border = Color(0xFF5A2F86)
     val Pink = Color(0xFFFF2EA6)
@@ -63,6 +68,7 @@ object Glow {
         primary = Pink, onPrimary = OnAccent,
         primaryContainer = CardSel, onPrimaryContainer = Text,
         secondary = Gold, onSecondary = Color.Black,
+        secondaryContainer = CardSelHi, onSecondaryContainer = Color.White,
         tertiary = Violet, onTertiary = Color.White,
         background = Bg, onBackground = Text,
         surface = Panel, onSurface = Text,
@@ -93,8 +99,20 @@ fun NeonButton(text: String, enabled: Boolean = true, modifier: Modifier = Modif
         .clip(shape).background(Glow.Neon)
         .clickable(enabled = enabled, onClick = onClick)
         .padding(horizontal = 22.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
-        Text(text, color = Glow.OnAccent, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+        Text(text, color = Glow.OnAccent, fontWeight = FontWeight.Bold, fontSize = 15.sp,
+            style = MaterialTheme.typography.labelLarge.copy(shadow = Shadow(Color(0x66000000), blurRadius = 6f)))
     }
+}
+
+/** The wordmark: "Glow" gold + "Job" pink, each with a soft neon halo. */
+@Composable
+fun Wordmark(modifier: Modifier = Modifier, fontSize: TextUnit = 21.sp) {
+    Text(buildAnnotatedString {
+        pushStyle(SpanStyle(color = Glow.Gold, shadow = Shadow(Glow.Gold.copy(alpha = 0.7f), blurRadius = 18f)))
+        append("Glow"); pop()
+        pushStyle(SpanStyle(color = Glow.PinkSoft, shadow = Shadow(Glow.Pink.copy(alpha = 0.8f), blurRadius = 18f)))
+        append("Job"); pop()
+    }, fontSize = fontSize, fontWeight = FontWeight.Bold, modifier = modifier)
 }
 
 /** Selectable card (mode / option): deeper fill and neon outline when selected. */

@@ -370,8 +370,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shadow
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
@@ -394,6 +398,7 @@ object Glow {{
         primary = Pink, onPrimary = OnAccent,
         primaryContainer = CardSel, onPrimaryContainer = Text,
         secondary = Gold, onSecondary = Color.Black,
+        secondaryContainer = CardSelHi, onSecondaryContainer = Color.White,
         tertiary = Violet, onTertiary = Color.White,
         background = Bg, onBackground = Text,
         surface = Panel, onSurface = Text,
@@ -424,8 +429,20 @@ fun NeonButton(text: String, enabled: Boolean = true, modifier: Modifier = Modif
         .clip(shape).background(Glow.Neon)
         .clickable(enabled = enabled, onClick = onClick)
         .padding(horizontal = 22.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {{
-        Text(text, color = Glow.OnAccent, fontWeight = FontWeight.Bold, fontSize = 15.sp)
+        Text(text, color = Glow.OnAccent, fontWeight = FontWeight.Bold, fontSize = 15.sp,
+            style = MaterialTheme.typography.labelLarge.copy(shadow = Shadow(Color(0x66000000), blurRadius = 6f)))
     }}
+}}
+
+/** The wordmark: "Glow" gold + "Job" pink, each with a soft neon halo. */
+@Composable
+fun Wordmark(modifier: Modifier = Modifier, fontSize: TextUnit = 21.sp) {{
+    Text(buildAnnotatedString {{
+        pushStyle(SpanStyle(color = Glow.Gold, shadow = Shadow(Glow.Gold.copy(alpha = 0.7f), blurRadius = 18f)))
+        append("Glow"); pop()
+        pushStyle(SpanStyle(color = Glow.PinkSoft, shadow = Shadow(Glow.Pink.copy(alpha = 0.8f), blurRadius = 18f)))
+        append("Job"); pop()
+    }}, fontSize = fontSize, fontWeight = FontWeight.Bold, modifier = modifier)
 }}
 
 /** Selectable card (mode / option): deeper fill and neon outline when selected. */
@@ -479,6 +496,7 @@ ThemeData glowJobTheme() {{
     primary: GlowColors.pink, onPrimary: GlowColors.onAccent,
     primaryContainer: GlowColors.cardSel, onPrimaryContainer: GlowColors.text,
     secondary: GlowColors.gold, onSecondary: Colors.black,
+    secondaryContainer: GlowColors.cardSelHi, onSecondaryContainer: Colors.white,
     tertiary: GlowColors.violet, onTertiary: Colors.white,
     error: GlowColors.err, onError: Colors.black,
     surface: GlowColors.panel, onSurface: GlowColors.text, onSurfaceVariant: GlowColors.muted,
