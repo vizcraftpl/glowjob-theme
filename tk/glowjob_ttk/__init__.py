@@ -45,7 +45,10 @@ def set_theme(root, rounded: bool = True) -> None:
         root.tk.call("source", str(TCL))
         style.theme_use(THEME)
         if rounding is not None:
-            rounding.apply(root, scale)
+            try:
+                rounding.apply(root, scale)
+            except Exception as e:   # the theme still works, with Sun Valley's small corners
+                print(f"[glowjob_ttk] rounded corners not applied: {e}")
         root._glowjob_ttk_loaded = True
     else:
         style.theme_use(THEME)
