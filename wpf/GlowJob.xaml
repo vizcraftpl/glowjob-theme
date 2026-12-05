@@ -1,4 +1,4 @@
-<!-- GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+<!-- GlowJob Theme - generated from tokens.json by build.py, do not edit by hand. Copyright 2026 Vizcraft.pl Jacek Jabłonowski. SPDX-License-Identifier: Apache-2.0
      WPF: add to App.xaml  <ResourceDictionary Source="GlowJob.xaml"/>  (inside Application.Resources /
      ResourceDictionary.MergedDictionaries). Implicit styles cover Window, Button, TextBox, ComboBox, CheckBox,
      ProgressBar, ToolTip; keyed: GjPrimaryButton, GjCard (Border), GjTile (ToggleButton), GjMuted (TextBlock). -->

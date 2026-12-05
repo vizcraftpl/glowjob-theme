@@ -1,4 +1,4 @@
-# GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+# GlowJob Theme - generated from tokens.json by build.py, do not edit by hand. Copyright 2026 Vizcraft.pl Jacek Jabłonowski. SPDX-License-Identifier: Apache-2.0
 # matplotlib:  plt.style.use("path/to/glowjob.mplstyle")
 figure.facecolor: 120424
 figure.edgecolor: 120424

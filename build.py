@@ -20,7 +20,7 @@ DATA = [c.upper() for c in T["dataColors"]["$value"]]
 NEON = [C["purple"], C["pink"], C["gold"]]
 FONTS = {k: v["$value"] for k, v in T["font"].items()}
 VERSION = "1.0.0"
-HEADER = "GlowJob theme - generated from tokens.json by build.py, do not edit by hand"
+HEADER = "GlowJob Theme - generated from tokens.json by build.py, do not edit by hand. Copyright 2026 Vizcraft.pl Jacek Jabłonowski. SPDX-License-Identifier: Apache-2.0"
 
 
 def rgb(h):
@@ -80,7 +80,7 @@ def css():
     data = "\n".join(f"  --gj-data-{i + 1}: {c};" for i, c in enumerate(DATA))
     body = fill(CSS_COMPONENTS, css_alpha)
     write("css/glowjob.css", f"""
-/* {HEADER}.
+/* {HEADER}
    Use: <link rel="stylesheet" href="glowjob.css"> and class="gj" on <body> (or any container). */
 :root {{
 {vars_}
@@ -184,7 +184,7 @@ def scss():
     rs = "\n".join(f"$gj-radius-{k}: {v}px !default;" for k, v in R.items())
     cmap = ",\n".join(f'  "{camel_to_kebab(k)}": $gj-{camel_to_kebab(k)}' for k in C)
     write("scss/_glowjob.scss", f"""
-// {HEADER}.
+// {HEADER}
 // Use: @use "glowjob" as gj;  then gj.$gj-pink, @include gj.neon-border(gj.$gj-card-sel), ...
 {vs}
 {rs}
@@ -223,7 +223,7 @@ def tailwind():
     rads = ",\n".join(f"        'gj-{k}': '{v}px'" for k, v in R.items())
     fam = lambda n: "[" + ", ".join(f"'{f}'" for f in FONTS[n]) + "]"
     write("tailwind/glowjob-preset.js", f"""
-// {HEADER}.
+// {HEADER}
 // Tailwind CSS v3:  module.exports = {{ presets: [require('./glowjob-preset.js')], ... }}
 // Classes: bg-gj-bg, text-gj-pink, border-gj-line, rounded-gj-card, bg-gj-neon, shadow-gj-glow, font-gj ...
 module.exports = {{
@@ -257,7 +257,7 @@ module.exports = {{
     v4d = "\n".join(f"  --color-gj-data-{i + 1}: {c};" for i, c in enumerate(DATA))
     v4r = "\n".join(f"  --radius-gj-{k}: {v}px;" for k, v in R.items())
     write("tailwind/glowjob.css", f"""
-/* {HEADER}.
+/* {HEADER}
    Tailwind CSS v4:  @import "tailwindcss";  @import "./glowjob.css";
    Classes: bg-gj-bg, text-gj-pink, border-gj-line, rounded-gj-card, bg-gj-neon, shadow-gj-glow, font-gj ... */
 @theme {{
@@ -348,7 +348,7 @@ def compose():
     vals = "\n".join(f"    val {n[0].upper() + n[1:]} = {k(n)}" for n in C)
     data = ", ".join(f"Color(0xFF{c[1:]})" for c in DATA)
     write("compose/GlowTheme.kt", f"""
-// {HEADER}.
+// {HEADER}
 // Jetpack Compose (Material 3). Copy into your app, change the package, wrap your UI in GlowTheme {{ }}.
 package pl.vizcraft.glowjob.theme
 
@@ -468,7 +468,7 @@ def flutter():
     vals = "\n".join(f"  static const {n} = {f(n)};" for n in C)
     data = ", ".join(f"Color(0xFF{c[1:]})" for c in DATA)
     write("flutter/glowjob_theme.dart", f"""
-// {HEADER}.
+// {HEADER}
 // Flutter (Material 3):  MaterialApp(theme: glowJobTheme(), ...)
 import 'package:flutter/material.dart';
 
@@ -671,7 +671,7 @@ QLabel { background: transparent; }
 
 
 def qt_write():
-    write("qt/glowjob.qss", f"/* {HEADER}.\n   Qt Widgets (PySide/PyQt/C++): app.setStyleSheet(open('glowjob.qss').read())\n"
+    write("qt/glowjob.qss", f"/* {HEADER}\n   Qt Widgets (PySide/PyQt/C++): app.setStyleSheet(open('glowjob.qss').read())\n"
           "   Icons (checkbox tick, combo arrow): QDir.addSearchPath('glowjob', '<path to>/qt/icons') first\n"
           "   Extras: btn.setProperty('primary', True) for the neon button, frame.setProperty('card', True) */\n"
           + fill(QSS, _qss_rgba))
@@ -682,7 +682,7 @@ def wpf():
     cols = "\n".join(f'    <Color x:Key="Gj{n[0].upper() + n[1:]}Color">{C[n]}</Color>' for n in C)
     brushes = "\n".join(f'    <SolidColorBrush x:Key="Gj{n[0].upper() + n[1:]}Brush" Color="{{StaticResource Gj{n[0].upper() + n[1:]}Color}}"/>'
                         for n in C)
-    write("wpf/GlowJob.xaml", f"""<!-- {HEADER}.
+    write("wpf/GlowJob.xaml", f"""<!-- {HEADER}
      WPF: add to App.xaml  <ResourceDictionary Source="GlowJob.xaml"/>  (inside Application.Resources /
      ResourceDictionary.MergedDictionaries). Implicit styles cover Window, Button, TextBox, ComboBox, CheckBox,
      ProgressBar, ToolTip; keyed: GjPrimaryButton, GjCard (Border), GjTile (ToggleButton), GjMuted (TextBlock). -->
@@ -1015,7 +1015,7 @@ def matplotlib():
     cyc = ", ".join(f"'{c[1:]}'" for c in DATA)
     s = lambda n: C[n][1:]
     write("matplotlib/glowjob.mplstyle", f"""
-# {HEADER}.
+# {HEADER}
 # matplotlib:  plt.style.use("path/to/glowjob.mplstyle")
 figure.facecolor: {s("bg")}
 figure.edgecolor: {s("bg")}

@@ -1,4 +1,4 @@
-// GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+// GlowJob Theme - generated from tokens.json by build.py, do not edit by hand. Copyright 2026 Vizcraft.pl Jacek Jabłonowski. SPDX-License-Identifier: Apache-2.0
 // Flutter (Material 3):  MaterialApp(theme: glowJobTheme(), ...)
 import 'package:flutter/material.dart';
 
