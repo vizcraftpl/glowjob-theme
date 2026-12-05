@@ -1,4 +1,4 @@
-// GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+// GlowJob Theme - generated from tokens.json by build.py, do not edit by hand. Copyright 2026 Vizcraft.pl Jacek Jabłonowski. SPDX-License-Identifier: Apache-2.0
 // Tailwind CSS v3:  module.exports = { presets: [require('./glowjob-preset.js')], ... }
 // Classes: bg-gj-bg, text-gj-pink, border-gj-line, rounded-gj-card, bg-gj-neon, shadow-gj-glow, font-gj ...
 module.exports = {

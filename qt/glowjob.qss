@@ -1,4 +1,4 @@
-/* GlowJob theme - generated from tokens.json by build.py, do not edit by hand.
+/* GlowJob Theme - generated from tokens.json by build.py, do not edit by hand. Copyright 2026 Vizcraft.pl Jacek Jabłonowski. SPDX-License-Identifier: Apache-2.0
    Qt Widgets (PySide/PyQt/C++): app.setStyleSheet(open('glowjob.qss').read())
    Icons (checkbox tick, combo arrow): QDir.addSearchPath('glowjob', '<path to>/qt/icons') first
    Extras: btn.setProperty('primary', True) for the neon button, frame.setProperty('card', True) */
